@@ -185,7 +185,7 @@ function arrancar(){
         saveCard(actCard);
 
         const ul = document.querySelector(`.card[data-id="${actCard._id}"] .task-list`);
-        if(ul) displayTask(ul, task, actCard);
+        if(ul) displayTask(ul, task, actCard, true);
 
         overlayTask.classList.remove('activo');
         formT.reset();
@@ -193,6 +193,7 @@ function arrancar(){
     }
 
     btnShare.style.display = puedesGestionarProyecto(project, user) ? '' : 'none';
+    btnAbrir.style.display = puedesGestionarProyecto(project, user) ? '' : 'none';
     //si puede gestionar el proyecto, que muestre el botón sino no se muestra.
 
     function addShared(){

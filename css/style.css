@@ -32,7 +32,7 @@ body{
     h1,h2,h3,h4,h5 {
         font-family: var(--heading-fonts);
         font-weight: 600;
-        color: var(--secondary-color);
+        color: var(--primary-text-color);
     }
     a {
         color: var(--text-link);
@@ -47,10 +47,10 @@ body{
     button{
         padding: 0.5rem 1rem;
         background-color: var(--btn-bg-color);
-        border: var(--border-color-input);
-        border-radius: 0.3rem;
+        border: 1px solid var(--border-color-input);
+        border-radius: 0.5rem;
         color: var(--btn-text-color);
-        font-weight: 600;
+        font-weight: 500;
         text-transform: uppercase;
         font-size: 0.9rem;
         &:hover{
@@ -61,6 +61,7 @@ body{
     input{
         border-radius: 0.5rem;
         padding: 0.3rem;
+        background-color: var(--bg-input);
         border: 1px solid var(--border-color-input);
         font-family: var(--heading-fonts);
         &[type=text]{
@@ -76,6 +77,7 @@ header{
     flex-direction: row;
     justify-content: space-between;
     align-items: center;
+    border-bottom: 1px solid var(--border-color-input);
     #menu ul{
         display: flex;
         flex-direction: row;
@@ -134,14 +136,15 @@ header{
             margin: 0;
             padding: 0.2rem;
             list-style: none;
-            background: var(--bg-color);
+            background: var(--bg-dropdown);
             border: 1px solid #ccc;
             min-width: 10rem;
+            border-radius: 0.4rem;
             #btnLogout{
                 background-color: unset;
-                color: var(--primary-color);
+                color: var(--text-dropdown);
                 &:hover{
-                    color:var(--btn-bg-color-hover);
+                    color:var(--text-dropdown-hover);
                 }
                 
             }
@@ -164,8 +167,8 @@ main{
 }
 
 .states{
-    min-width: 20rem;
-    min-height: 20rem;
+    flex: 0 0 22rem;
+    max-height: 70vh;
 }
 
 .state-header{
@@ -182,6 +185,7 @@ main{
   gap: 1rem;
   padding: 1rem 2rem;
   min-height: 20rem;
+  overflow-y: auto;
 }
 
 .overlay, .overlayTask, .overlayProject, .overlayShare{
@@ -219,6 +223,7 @@ main{
         border-radius: 0.4rem;
         padding:0.5rem 0.3rem;
         border: 1px solid var(--border-color-input);
+        background-color: var(--bg-input);
         &[type='text']{
             font-family: var(--heading-fonts);
             font-size: 0.9rem;
@@ -236,22 +241,26 @@ main{
     text-align: left;
     cursor: grab;
     text-transform: capitalize;
+    .task{
+        margin-top: 0.4rem;
+    }
+    h3,p{
+        overflow-wrap: anywhere;
+    }
     h3{
         font-weight: 700;
         font-size: 1rem;
+        margin-bottom: 0.4rem;
     }
     p{
         color: var(--primary-text-color);
         font-weight: 300;
         font-size: 0.8rem;
-        margin-top: 0.6rem;
     }
     a{
-        color: var(--primary-color);
         margin-top: 0.4rem;
         font-weight: 500;
         &:hover{
-            background-color: var(--btn-bg-color-hover);
             border-radius: 1rem;
             padding: 1rem;
         }
@@ -264,8 +273,17 @@ main{
     pointer-events: none;
 }
 
-#error, #signupErrores, #loginErrores{
-    color: red;
+.card, .proyecto{
+    transition: transform 0.18s ease, box-shadow 0.18s ease;
+    &:hover{
+        transform: translateY(-4px);
+        box-shadow: 0 6px 14px oklch(0% 0 0 / 0.15);
+    }
+}
+
+
+#error, #signupErrores, #loginErrores, #errorTit, #errorTask, #shareError{
+    color: var(--color-error);
     margin-top: 0.8rem;
     font-size: 0.9rem;
 }
@@ -292,14 +310,18 @@ main{
 .btnTask{
     border: none;
     background: none;
-    color: #ffffff9f;
+    color: var(--text-action-muted);
     font-size: 0.9rem;
     padding:1rem 0;
+    &:hover{
+        background-color: var(--bg-color);
+        color: var(--text-action);
+    }
 }
 
 
 .name-task{
-    color: #fff;
+    color: var(--text-strong-on-card);
 }
 
 

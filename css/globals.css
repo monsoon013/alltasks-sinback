@@ -2,7 +2,7 @@
 :root{
     color-scheme: light dark;
 
-    --bg-color: oklch(88.2% 0.007 53.4);
+    --bg-color: linear-gradient(180deg in oklch, oklch(91% 0.012 53.4) 60.0%, oklch(83% 0.025 43) 100.0%);
     --primary-color:oklch(33.9% 0.131 28);
     --accent-color: oklch(94.1% 0.024 77.5);;
     --primary-text-color: oklch(0.2362 0.031 102.89);
@@ -14,38 +14,24 @@
     --text-link-hover: oklch(92.3% 0.01 17.3);
     --text-on-brand: #f8f8f8;
     --bg-input: #ffffff;
-    --border-color-input: #999999;
+    --border-color-input: oklch(33.9% 0.131 28);
     --bg-card: oklch(92.3% 0.01 17.3);
     --bg-card-muted: #f8f8f8;
+    --text-action: oklch(33.9% 0.131 28);
+    --text-action-muted: oklch(33.9% 0.131 28 / 0.55);
+    --dropdown-bg:var(--bg-color);
+    --text-dropdown: var(--primary-color);
+    --text-action: oklch(33.9% 0.131 28);
+    --text-action-hover: oklch(26.9% 0.103 27.7);
+    --text-action-muted: oklch(33.9% 0.131 28 / 0.55); 
+    --bg-dropdown: oklch(94.1% 0.024 77.5); 
+    --text-dropdown: oklch(33.9% 0.131 28);
+    --text-dropdown-hover: oklch(26.9% 0.103 27.7);
+    --color-error:oklch(55% 0.19 27);
+    --text-strong-on-card: oklch(0.2362 0.031 102.89);
 
     --heading-fonts: "Manrope", sans-serif;
     --font-body: "Inter", sans-serif;
-    --heading-font-size: 0.9rem;
-    --size-body: 1rem;
-
-    --spacing-xs: 4px;
-    --spacing-sm: 8px;
-    --spacing-md: 16px;
-    --spacing-lg: 24px;
-    --spacing-xl: 32px;
-
-    --size-body-lg: 1.05rem;
-    --size-ui: 0.9rem;
-    --size-small: 0.85rem;
-    --size-xs: 0.75rem;
-    --size-site-title: 1.6rem;
-    --size-site-title-md: 2rem;
-    --size-site-title-lg: 2.4rem;
-    --size-insignia: 3rem;
-    --size-insignia-lg: 4rem;
-    --letter-spacing-nav: 0.1rem;
-
-    --border-width: 1px;
-    --border-width-thick: 2px;
-    --radius: 5px;
-    --radius-sm: 3px;
-    --size-touch-target: 2.75rem;
-    --size-visually-hidden: 1px;
 
     --bg-idea-tag: #FC5023;
     --bg-todo-tag: #FCDD23;
@@ -57,20 +43,30 @@
 
 @media (prefers-color-scheme: dark){
     :root {
-        --bg-color:linear-gradient(180deg in oklch, #141314 60.0%, #140101 100.0%);
-        --primary-color: oklch(33.9% 0.131 28);
+        --bg-color:linear-gradient(180deg in oklch, #221414 60.0%, #140101 100.0%);
+        --primary-color: oklch(20.853% 0.07253 26.193);
         --accent-color: oklch(94.1% 0.024 77.5);
         --primary-text-color: oklch(92.3% 0.01 17.3);
         --btn-bg-color: oklch(94.1% 0.024 77.5);
-        --btn-bg-color-hover: oklch(26.938% 0.10277 27.727);
+        --btn-bg-color-hover: oklch(17.899% 0.05925 25.498);
         --btn-text-color: oklch(33.9% 0.131 28);
         --text-muted: #b8a3a3;
         --text-link: oklch(94.1% 0.024 77.5);
         --text-link-hover: oklch(92.3% 0.01 17.3);
-        --bg-input: #2c2d31;
+        --bg-input: #201e1e;
         --border-color-input: #856b6b;
-        --bg-card: oklch(12.5% 0.044 26.4);
+        --bg-card: oklch(16.867% 0.03192 20.977);
         --bg-card-muted: #998585;
+        --text-action: oklch(92.3% 0.01 17.3);
+        --text-action-hover: oklch(97% 0.005 17.3);
+        --text-action-muted: oklch(92.3% 0.01 17.3 / 0.55);
+        --bg-dropdown:oklch(94.1% 0.024 77.5);
+        --text-dropdown: oklch(23.489% 0.08408 26.633);
+        --text-dropdown-hover: oklch(17.9% 0.059 25.5);
+        --color-error:oklch(72% 0.17 27);
+        --text-strong-on-card: oklch(96% 0.005 17.3);
+
+
         --bg-idea-tag: #e6552d;
         --bg-todo-tag: #e9d032;
         --bg-doing-tag: #6124e4;
