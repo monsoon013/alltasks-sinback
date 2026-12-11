@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro - allTasks</title>
+    <link rel="stylesheet" href="css/globals.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Manrope:wght@200..800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <nav id="menu">
+            <ul>
+                <li class="nav-item">
+                    <a href="index.html">Mis proyectos</a>
+                </li>
+                <li class="nav-item">
+                    <a href="shared.html">Compartidos</a>
+                </li>
+            </ul>
+        </nav>
+        <div class="profile">
+            <button id="newC">Nueva Tarea</button>
+            <a href="login.html" id="profilePic">Profile</a>
+            <div id="userMenu" hidden>
+                <button type="button" id="userBtn" aria-haspopup="true" aria-expanded="false"></button>
+                <ul id="userDropdown" hidden>
+                    <li><button type="button" id="btnLogout">Cerrar sesión</button></li>
+                </ul>
+            </div>
+        </div>
+    </header>
+    <main>
+        <div class="forms">
+            <form id="rexistro">
+                <label for="nome">Nombre</label>
+                <input type="text" id="nome" name="nome">
+                <label for="user">Usuario</label>
+                <input type="text" id="userNameSign" name="user" maxlength="15">
+                <label for="contrasinal">Contraseña</label>
+                <input type="password" id="pwd" name="contrasinal">
+                <label for="email">Correo eletrónico</label>
+                <input type="email" id="email" name="email">
+                
+                <p id="signupErrores"></p>
+
+                <button type="submit" id="rexistrarse">Registrarse</button>
+            </form>
+
+            <form id="login">
+                <label for="userNameLog">Usuario</label>
+                <input type="text" id="userNameLog" name="userNameLog" maxlength="15">
+                <label for="contrasinalLog">Contraseña</label>
+                <input type="password" id="psswdLog" name="contrasinalLog">        
+                <p id="loginErrores"></p>
+
+                <button type="submit" id="aceder">Acceder</button>
+            </form>
+        
+        </div>
+
+    </main>
+
+    <script src="js/storage.js"></script>
+    <script src="js/auth.js"></script>
+    <script type="module" src='js/login.js' defer></script>
+
+    
+</body>
+</html>

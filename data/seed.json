@@ -1,0 +1,11 @@
+{
+  "users": [
+    { "_id": "u1", "user": "admin", "pwd": "admin123", "email": "admin@alltasks.com", "rol": "admin" },
+    { "_id": "u2", "user": "pikmin", "pwd": "pik123", "email": "pikmin@alltasks.com", "rol": "user" },
+    {"_id": "u3", "user":"ras", "pwd":"aaa123", "email":"aaa@aaa.com", "rol":"user" }
+  ],
+  "projects": [
+    { "_id": "p1", "title": "Proyecto del pikmin", "owner": "u2", "members": ["u3"] }
+  ],
+  "cards": []
+}

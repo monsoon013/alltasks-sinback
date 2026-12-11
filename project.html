@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Proyecto </title>
+    <link rel="stylesheet" href="css/globals.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link href=" https://cdn.jsdelivr.net/npm/dragula@3.7.3/dist/dragula.min.css " rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Manrope:wght@200..800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <nav id="menu">
+            <ul>
+                <li class="nav-item">
+                    <a href="index.html">Mis proyectos</a>
+                </li>
+                <li class="nav-item">
+                    <a href="shared.html">Compartidos</a>
+                </li>
+            </ul>
+        </nav>
+        <div class="profile">
+            <button id="newC">Nueva Tarjeta</button>
+            <button id="btnShareProject">Compartir proyecto</button>
+            <a href="login.html" id="profilePic">Profile</a>
+            <div id="userMenu" hidden>
+                <button type="button" id="userBtn" aria-haspopup="true" aria-expanded="false"></button>
+                <ul id="userDropdown" hidden>
+                    <li><button type="button" id="btnLogout">Cerrar sesión</button></li>
+                </ul>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section id="project">
+            <div class="states">
+                <section class="state-header">
+                    <p class="header">Idea</p>
+                    <hr>
+                    <div class="ideas" id="displayIdeas"></div>
+                </section>
+            </div>
+            <div class="states">
+                <section class="state-header">
+                    <p class="header">To Do</p>
+                    <hr>
+                    <div class="to-dos" id="displayToDo"></div>
+                </section>
+                
+            </div>
+            <div class="states">
+                <section class="state-header">
+                    <p class="header">Doing</p>
+                    <hr>
+                    <div class="doings" id="displayDoing"></div>
+                </section>
+            </div>
+            <div class="states">
+                <section class="state-header">
+                    <p class="header">Done</p>
+                    <hr>
+                    <div class="done" id="displayDone"></div>
+                </section>
+            </div>
+        </section>
+    </main>
+
+    <div id="newCard" class="overlay">
+        <form id="modal">
+            <label>Nombre de la nueva tarea</label>
+            <input type="text" id="nameCard" placeholder="Nombre">
+            <p id="errorTit" hidden>* Tienes que añadir un título</p>
+            <label>Descripción</label>
+            <textarea type="text" id="descCard" placeholder="Descripción"></textarea>
+            <div class="botones">
+                <button type="button" id="createCard">Crear tarjeta</button>            
+            </div>
+        </form>
+    </div>
+
+
+    <div id="newTask" class="overlayTask">
+        <form id="modalT">
+            <label>Nombre de la nueva tarea</label>
+            <input type="text" id="nameTask" placeholder="Introduce la tarea">
+            <p id="errorTask" hidden>* Tienes que añadir un título</p>
+            <div class="botones">
+                <button type="button" id="createTask">Crear tarea</button>            
+            </div>
+        </form>
+    </div>
+    <template id="taskList">
+        <li class="task">
+            <label>
+                <input type="checkbox" class='check-task'>
+                <p class="name-task"></p>
+            </label>
+        </li>
+    </template>
+
+    <div id="newShare" class="overlayShare">
+        <form id="sharedModal">
+            <input id="shareUser" placeholder="Introduce el nombre de usuario">
+            <p id="shareError" hidden></p>
+            <button id='btnAddShare' type="button">Compartir</button>
+            <button id="btnCancelShare" type="button">Cancelar</button>
+        </form>
+    </div>
+
+    <script src='https://cdn.jsdelivr.net/npm/dragula@3.7.3/dist/dragula.min.js'></script>
+    <script src="js/storage.js"></script>
+    <script src="js/auth.js"></script>
+    <script type="module" src="js/project.js"></script>
+    
+</body>
+</html>
