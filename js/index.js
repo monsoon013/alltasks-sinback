@@ -40,7 +40,7 @@ if(user){ //no hace falta una prueba de si es null, ya que autorización ya lo h
 
         const visibles = getProjects().filter(p => puedesVerProyecto(p, user));
         if(visibles.length === 0){
-            cont.innerHTML = '<p>Creo que estamos en el vacío mismo, crea algo, no sé</p>';
+            cont.innerHTML = '<p id=mensajeVacio >Creo que estamos en el vacío mismo, crea algo, no sé</p>';
             return;
         }
 

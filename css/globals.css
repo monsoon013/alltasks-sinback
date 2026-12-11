@@ -2,18 +2,20 @@
 :root{
     color-scheme: light dark;
 
-    --bg-color: oklch(0.9842 0.008 98.88);
-    --primary-color:oklch(0.4749 0.075 106.99);
-    --secondary-color: oklch(0.7969 0.0588 207.11);
-    --accent-color: oklch(0.5008 0.1437 273.5);
+    --bg-color: oklch(88.2% 0.007 53.4);
+    --primary-color:oklch(33.9% 0.131 28);
+    --accent-color: oklch(94.1% 0.024 77.5);;
     --primary-text-color: oklch(0.2362 0.031 102.89);
+    --btn-bg-color:oklch(33.9% 0.131 28);
+    --btn-bg-color-hover: oklch(26.938% 0.10277 27.727);
+    --btn-text-color: oklch(94.1% 0.024 77.5);
     --text-muted: #555555;
-    --text-link: oklch(0.5008 0.1437 273.5);
-    --text-link-hover: oklch(0.6107 0.1437 273.5);
+    --text-link: oklch(94.1% 0.024 77.5);
+    --text-link-hover: oklch(92.3% 0.01 17.3);
     --text-on-brand: #f8f8f8;
     --bg-input: #ffffff;
     --border-color-input: #999999;
-    --bg-card: #f8f8f8;
+    --bg-card: oklch(92.3% 0.01 17.3);
     --bg-card-muted: #f8f8f8;
 
     --heading-fonts: "Manrope", sans-serif;
@@ -55,22 +57,23 @@
 
 @media (prefers-color-scheme: dark){
     :root {
-        --bg-color: oklch(0.1433 0.0154 101.71);
-        --primary-color: oklch(0.8584 0.0709 106.02);
-        --secondary-color: oklch(0.4795 0.0599 207.78);
-        --accent-color: oklch(0.5008 0.1437 273.5);
-        --primary-text-color: oklch(0.9519 0.0239 101.67);
-        --text-muted: #a3a9b8;
-        --text-on-brand: #ffffff;
-        --text-link: oklch(0.5008 0.1437 273.5);
-        --text-link-hover: oklch(0.7828 0.1437 273.5);
+        --bg-color:linear-gradient(180deg in oklch, #141314 60.0%, #140101 100.0%);
+        --primary-color: oklch(33.9% 0.131 28);
+        --accent-color: oklch(94.1% 0.024 77.5);
+        --primary-text-color: oklch(92.3% 0.01 17.3);
+        --btn-bg-color: oklch(94.1% 0.024 77.5);
+        --btn-bg-color-hover: oklch(26.938% 0.10277 27.727);
+        --btn-text-color: oklch(33.9% 0.131 28);
+        --text-muted: #b8a3a3;
+        --text-link: oklch(94.1% 0.024 77.5);
+        --text-link-hover: oklch(92.3% 0.01 17.3);
         --bg-input: #2c2d31;
-        --border-color-input: #6b7385;
-        --bg-card: #3a3b3f;
-        --bg-card-muted: #818591;
-        --bg-idea-tag: #C6583B;
-        --bg-todo-tag: #C6B33B;
-        --bg-doing-tag: #5732a7;
-        --bg-done-tag: #2A8E55;
+        --border-color-input: #856b6b;
+        --bg-card: oklch(12.5% 0.044 26.4);
+        --bg-card-muted: #998585;
+        --bg-idea-tag: #e6552d;
+        --bg-todo-tag: #e9d032;
+        --bg-doing-tag: #6124e4;
+        --bg-done-tag: #22ec7a;
     }
 }

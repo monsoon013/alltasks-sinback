@@ -4,23 +4,31 @@
     margin: 0;
 }
 
+html{
+    min-height: 100vh;
+}
+
 .forms{
     display: flex;
     flex-direction: row;
     margin: 2rem;
     justify-content: space-around;
+    align-items: center;
+    min-height: 70vh;
+    
 
     form{
         display: flex;
         flex-direction: column;
+        
     }
 }
 
 body{
-    background-color: var(--bg-input);
+    background: var(--bg-color);
     font-family: var(--font-body);
     color: var(--primary-text-color);
-    min-width: 100vh;
+
     h1,h2,h3,h4,h5 {
         font-family: var(--heading-fonts);
         font-weight: 600;
@@ -33,6 +41,32 @@ body{
             text-decoration: underline;
         }
     }
+    p{
+        color: var(--primary-text-color);
+    }
+    button{
+        padding: 0.5rem 1rem;
+        background-color: var(--btn-bg-color);
+        border: var(--border-color-input);
+        border-radius: 0.3rem;
+        color: var(--btn-text-color);
+        font-weight: 600;
+        text-transform: uppercase;
+        font-size: 0.9rem;
+        &:hover{
+            background-color: var(--btn-bg-color-hover);
+            color: var(--accent-color);
+        }
+    }
+    input{
+        border-radius: 0.5rem;
+        padding: 0.3rem;
+        border: 1px solid var(--border-color-input);
+        font-family: var(--heading-fonts);
+        &[type=text]{
+            font-family: var(--heading-fonts);
+        }
+    }
 
 }
 
@@ -41,14 +75,18 @@ header{
     display: flex;
     flex-direction: row;
     justify-content: space-between;
+    align-items: center;
     #menu ul{
         display: flex;
         flex-direction: row;
         li{
             padding: 1.5rem 2rem;
             list-style-type: none;
+            font-size: 0.9rem;
+            font-weight: 500;
+            text-transform: uppercase;
             a{
-                color: #000;
+                color: var(--text-link);
                 text-decoration: none;
                 &:hover{
                     color: #fff;
@@ -66,7 +104,26 @@ header{
         flex-direction: row;
         padding: 1.5rem 2rem;
         align-content: center;
-        
+        align-items: center;
+        gap: 3rem;
+        #profilePic{
+            text-transform: uppercase;
+            text-decoration: unset;
+            font-weight: 500;
+            font-size: 0.9rem;
+            &:hover{
+                color: #fff;
+                text-decoration: underline;
+            }
+        }
+        #newC{
+            background-color: var(--accent-color);
+            color: var(--primary-color);
+            &:hover{
+                background-color: var(--btn-bg-color-hover);
+                color: var(--accent-color);
+            }
+        }
     }
 
     #userMenu { 
@@ -75,11 +132,19 @@ header{
             position: absolute;
             right: 0;
             margin: 0;
-            padding: .25rem 0;
+            padding: 0.2rem;
             list-style: none;
-            background: #fff;
+            background: var(--bg-color);
             border: 1px solid #ccc;
             min-width: 10rem;
+            #btnLogout{
+                background-color: unset;
+                color: var(--primary-color);
+                &:hover{
+                    color:var(--btn-bg-color-hover);
+                }
+                
+            }
         }
     }
 
@@ -92,6 +157,7 @@ main{
         align-content: start;
         justify-content: space-around;
         padding: 4rem 2rem;
+
         
 
     }
@@ -138,9 +204,26 @@ main{
     display: flex;
     flex-direction: column;
     gap: 1rem;
-    border-radius: 5px;
+    border-radius: 0.9rem;
     max-width: 90%;
     text-align: left;
+    border: 1px solid var(--border-color-input);
+    button{
+        margin-top:0.5rem;
+    }
+    
+}
+
+#modal{
+    #descCard{
+        border-radius: 0.4rem;
+        padding:0.5rem 0.3rem;
+        border: 1px solid var(--border-color-input);
+        &[type='text']{
+            font-family: var(--heading-fonts);
+            font-size: 0.9rem;
+        }
+    }
 }
 
 .card{
@@ -149,16 +232,29 @@ main{
     padding: 1rem 1.5rem;
     background-color:var(--bg-card);
     border-radius: 1rem;
-    border: 1px solid #b3b3b3;
+    border: 1px solid var(--border-color-input);
     text-align: left;
     cursor: grab;
+    text-transform: capitalize;
     h3{
         font-weight: 700;
         font-size: 1rem;
     }
     p{
+        color: var(--primary-text-color);
         font-weight: 300;
         font-size: 0.8rem;
+        margin-top: 0.6rem;
+    }
+    a{
+        color: var(--primary-color);
+        margin-top: 0.4rem;
+        font-weight: 500;
+        &:hover{
+            background-color: var(--btn-bg-color-hover);
+            border-radius: 1rem;
+            padding: 1rem;
+        }
     }
 }
 
@@ -170,22 +266,10 @@ main{
 
 #error, #signupErrores, #loginErrores{
     color: red;
+    margin-top: 0.8rem;
+    font-size: 0.9rem;
 }
 
-#projects{
-    display: flex;
-    flex-direction: column;
-    width: 100%;
-    gap: 3rem;
-}
-
-.proyecto{
-    display: flex;
-    background-color: #ccc;
-    width: 100%;
-    padding: 1rem 2rem;
-
-}
 
 #displayIdeas h3::before,
 #displayToDo h3::before,
@@ -230,4 +314,109 @@ label {
 
 .card hr {
     margin: 1rem 0;
+}
+
+.registro{
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    align-content: center;  
+    padding: 2rem 3rem;
+    border: 1px solid var(--border-color-input);
+    border-radius: 0.7rem;
+    background-color: var(--bg-card);
+    
+}
+
+#rexistro{
+    display: flex;
+    flex-direction: column;
+    align-content: center;
+    gap: 0.5rem;
+    label{
+        margin-top: 1rem;
+    }
+    button{
+        margin-top:2.5rem;
+    }
+}
+
+.conectarse{
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    padding: 2rem 3rem;
+    border: 1px solid var(--border-color-input);
+    border-radius: 0.7rem;
+    background-color: var(--bg-card);
+    label{
+        margin-top: 1rem;
+    }
+    button{
+        margin-top:2.5rem;
+    }
+}
+
+
+/* index.html */
+
+
+header{
+    #btnNewProject, #userBtn{
+        background-color: var(--accent-color);
+        color: var(--primary-color);
+        &:hover{
+            color: var(--accent-color);
+            background-color: var(--btn-bg-color-hover);
+        }
+    }
+    
+    
+}
+
+#projects{
+    display: grid;
+    grid-template-columns:repeat(auto-fit, minmax(350px, 1fr));
+    gap: 8rem;
+    padding: 6rem 7rem;
+    .proyecto{
+        display: flex;
+        flex-direction: column;
+        max-width: 350px;
+        padding: 4rem 2rem;
+        gap: 1rem;
+        border-radius: 1rem 3rem 1rem 1rem;
+        background-color: var(--bg-card);
+        border: 1px solid var(--border-color-input);
+        h3{
+            font-weight: 800;
+            text-transform: capitalize;
+        }
+
+    }
+    #mensajeVacio{
+        display: flex;
+        justify-content: center;
+        align-content: center;
+        font-weight: 500;
+        font-size: 1.5rem;
+        opacity: 0.4;
+    }
+    
+}
+
+
+/* project.html */
+
+header{
+    #btnNewProject, #userBtn, #btnShareProject{
+        background-color: var(--accent-color);
+        color: var(--primary-color);
+        &:hover{
+            color: var(--accent-color);
+            background-color: var(--btn-bg-color-hover);
+        }
+    }
+    
+    
 }
